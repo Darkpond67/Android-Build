@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">HeadlinesNow</string>
+    
+    <!-- Widget descriptions -->
+    <string name="news_widget_description">Stay updated with latest headlines</string>
+    <string name="compact_widget_description">Compact news headlines widget</string>
+    <string name="list_widget_description">List of latest news headlines</string>
+    
+    <!-- Widget content -->
+    <string name="widget_loading">Loading headlines...</string>
+    <string name="widget_no_data">No headlines available</string>
+    <string name="widget_tap_to_open">Tap to open app</string>
+    <string name="widget_refresh">Refresh</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="theme_title">Theme</string>
+    <string name="font_size_title">Font Size</string>
+    <string name="auto_refresh_title">Auto Refresh</string>
+    <string name="show_images_title">Show Images</string>
+    <string name="refresh_interval_title">Refresh Interval</string>
+    
+    <!-- Categories -->
+    <string name="category_general">General</string>
+    <string name="category_business">Business</string>
+    <string name="category_entertainment">Entertainment</string>
+    <string name="category_health">Health</string>
+    <string name="category_science">Science</string>
+    <string name="category_sports">Sports</string>
+    <string name="category_technology">Technology</string>
+    
+    <!-- Error messages -->
+    <string name="error_network">Network error. Please check your connection.</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_no_data">No news data available</string>
+    
+    <!-- Actions -->
+    <string name="retry">Retry</string>
+    <string name="refresh">Refresh</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="back">Back</string>
+</resources>

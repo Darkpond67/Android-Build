@@ -1,0 +1,138 @@
+[
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.headlinesnow.android.app-main-6:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.headlinesnow.android.app-main-6:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.headlinesnow.android.app-main-6:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.headlinesnow.android.app-main-6:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.headlinesnow.android.app-main-6:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/drawable_bullet_point.xml.flat",
+        "source": "com.headlinesnow.android.app-main-6:/drawable/bullet_point.xml"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/drawable_ic_news.xml.flat",
+        "source": "com.headlinesnow.android.app-main-6:/drawable/ic_news.xml"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/xml_news_widget_info.xml.flat",
+        "source": "com.headlinesnow.android.app-main-6:/xml/news_widget_info.xml"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/layout_compact_widget_preview.xml.flat",
+        "source": "com.headlinesnow.android.app-main-6:/layout/compact_widget_preview.xml"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/xml_compact_news_widget_info.xml.flat",
+        "source": "com.headlinesnow.android.app-main-6:/xml/compact_news_widget_info.xml"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/drawable_news_item_background.xml.flat",
+        "source": "com.headlinesnow.android.app-main-6:/drawable/news_item_background.xml"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.headlinesnow.android.app-main-6:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.headlinesnow.android.app-main-6:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/layout_compact_widget_loading.xml.flat",
+        "source": "com.headlinesnow.android.app-main-6:/layout/compact_widget_loading.xml"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/drawable_widget_background.xml.flat",
+        "source": "com.headlinesnow.android.app-main-6:/drawable/widget_background.xml"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/xml_backup_rules.xml.flat",
+        "source": "com.headlinesnow.android.app-main-6:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.headlinesnow.android.app-main-6:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.headlinesnow.android.app-main-6:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.headlinesnow.android.app-main-6:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.headlinesnow.android.app-main-6:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.headlinesnow.android.app-main-6:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.headlinesnow.android.app-main-6:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.headlinesnow.android.app-main-6:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.headlinesnow.android.app-main-6:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/xml_data_extraction_rules.xml.flat",
+        "source": "com.headlinesnow.android.app-main-6:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/drawable_ic_refresh.xml.flat",
+        "source": "com.headlinesnow.android.app-main-6:/drawable/ic_refresh.xml"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.headlinesnow.android.app-main-6:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/layout_list_widget_loading.xml.flat",
+        "source": "com.headlinesnow.android.app-main-6:/layout/list_widget_loading.xml"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.headlinesnow.android.app-main-6:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/layout_widget_preview.xml.flat",
+        "source": "com.headlinesnow.android.app-main-6:/layout/widget_preview.xml"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.headlinesnow.android.app-main-6:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/layout_list_widget_preview.xml.flat",
+        "source": "com.headlinesnow.android.app-main-6:/layout/list_widget_preview.xml"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/xml_list_news_widget_info.xml.flat",
+        "source": "com.headlinesnow.android.app-main-6:/xml/list_news_widget_info.xml"
+    },
+    {
+        "merged": "com.headlinesnow.android.app-debug-4:/layout_widget_loading.xml.flat",
+        "source": "com.headlinesnow.android.app-main-6:/layout/widget_loading.xml"
+    }
+]

@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.headlinesnow.android.app-mergeDebugResources-2:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\seand\\.gradle\\caches\\8.13\\transforms\\84075c227b7ede7c2f4cb59fd63cd382\\transformed\\appcompat-1.6.1\\res\\values-hdpi-v4\\values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}
